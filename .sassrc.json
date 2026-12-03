@@ -1,0 +1,11 @@
+{
+  "quietDeps": true,
+  "silenceDeprecations": [
+    "import",
+    "if-function",
+    "global-builtin",
+    "color-functions",
+    "abs-percent",
+    "function-units"
+  ]
+}
